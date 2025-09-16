@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/src",
+  "command": "/usr/bin/arm-none-eabi-g++ -DSTM32F4 -DSTM32F4CCM -DSTM32F407VG -I/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/src -I/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include -ggdb3 -Os -fdata-sections -ffunction-sections -fno-common -fno-exceptions -Wall -Wextra -Wshadow -Wdouble-promotion -Wundef -Wconversion -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=c++17 -o CMakeFiles/es.dir/main.cpp.obj -c /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/src/main.cpp",
+  "file": "/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/src/main.cpp"
+}
+]

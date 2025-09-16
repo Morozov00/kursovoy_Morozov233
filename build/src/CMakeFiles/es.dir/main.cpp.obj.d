@@ -1,0 +1,19 @@
+src/CMakeFiles/es.dir/main.cpp.obj: \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/src/main.cpp \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/rcc.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/cm3/common.h \
+ /usr/lib/gcc/arm-none-eabi/12.2.1/include/stdint.h \
+ /usr/lib/gcc/arm-none-eabi/12.2.1/include/stdbool.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/memorymap.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/f4/memorymap.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/cm3/memorymap.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/f4/rcc.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/pwr.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/f4/pwr.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/common/pwr_common_v1.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/common/rcc_common_all.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/gpio.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/f4/gpio.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/common/gpio_common_f24.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/common/gpio_common_f234.h \
+ /home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-src/include/libopencm3/stm32/common/gpio_common_all.h

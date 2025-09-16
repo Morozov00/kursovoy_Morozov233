@@ -1,0 +1,14 @@
+# Target labels
+ llibopencm3-populate
+# Source files and their labels
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/CMakeFiles/llibopencm3-populate
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/CMakeFiles/llibopencm3-populate.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/CMakeFiles/llibopencm3-populate-complete.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/llibopencm3-populate-prefix/src/llibopencm3-populate-stamp/llibopencm3-populate-build.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/llibopencm3-populate-prefix/src/llibopencm3-populate-stamp/llibopencm3-populate-configure.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/llibopencm3-populate-prefix/src/llibopencm3-populate-stamp/llibopencm3-populate-download.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/llibopencm3-populate-prefix/src/llibopencm3-populate-stamp/llibopencm3-populate-install.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/llibopencm3-populate-prefix/src/llibopencm3-populate-stamp/llibopencm3-populate-mkdir.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/llibopencm3-populate-prefix/src/llibopencm3-populate-stamp/llibopencm3-populate-patch.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/llibopencm3-populate-prefix/src/llibopencm3-populate-stamp/llibopencm3-populate-test.rule
+/home/morozov_ge/Документы/kursovoy_233/kursovoy_Morozov233/build/_deps/llibopencm3-subbuild/llibopencm3-populate-prefix/src/llibopencm3-populate-stamp/llibopencm3-populate-update.rule
